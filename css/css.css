@@ -1,0 +1,84 @@
+
+      .cl{
+        background-color: #2b7cff;
+        text-align: center;
+        color: white;
+      }
+      :root {
+        --bg: #f5f7fb;
+        --card: #ffffff;
+        --accent: #2b7cff;
+        --muted: #6b7280;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background:black;
+        color: #111;
+      }
+      .contenedor-areas {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-bottom: 20px;
+      }
+      .area-box {
+        background: grey;
+        padding: 12px;
+        border-radius: 8px;
+        width: 360px;
+      }
+      .area-box h1 {
+        font-size: 1rem;
+        margin: 0 0 8px;
+      }
+      .area-box nav {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      button {
+        background: var(--accent);
+        color: #fff;
+        border: 0;
+        padding: 8px 10px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button:hover {
+        opacity: 0.95;
+      }
+      section {
+        display: none;
+        background: var(--card);
+        padding: 14px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+        margin-bottom: 12px;
+      }
+      section h2 {
+        margin-top: 0;
+      }
+      .resultado {
+        margin-top: 8px;
+        padding: 8px;
+        background: #f7f9fc;
+        border-radius: 6px;
+        color: var(--muted);
+      }
+      input {
+        padding: 6px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        margin: 0 6px;
+      }
+@media (max-width: 700px) {
+    .area-box {
+        flex: 1 1 100%;   /* ocupa todo el ancho de la pantalla */
+    }
+}
